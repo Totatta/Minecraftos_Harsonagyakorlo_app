@@ -57,3 +57,12 @@ L:1/8
 K:C clef=bass
 z8 | z8 | E, E, D, C, D,2 A,,2 | B,,2 C, D, C,2 G,,2 | C, C, B,, C, D, D, C, D, |
 E, E, F, E, E,2 D,2 | C, C, D, D, E,2 E,2 |1 F, F, E, D, C,2 C,2 :|2 F, F, E, D, C,2 C,2- || C,8 | z8 |]
+
+X:1
+T:Befújás – fekvések
+C:skálázó bemelegítés
+M:4/4
+L:1/8
+K:C clef=bass
+_B,4 F,4 | _B,,4 z4 | A,4 E,4 | A,,4 z4 | _A,4 _E,4 | _A,,4 z4 | G,4 D,4 | G,,4 z4 |
+_G,4 _D,4 | _G,,4 z4 | F,4 C,4 | F,,4 z4 | E,4 B,,4 | E,,4 z4 |]
