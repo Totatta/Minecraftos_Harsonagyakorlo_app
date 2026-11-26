@@ -75,3 +75,12 @@ L:1/8
 K:Eb clef=bass
 B,, | E,2 G,E, | F,2 A,F, | G,E,B,G, | F,2 z B,, | E,2 G,E, | F,2 A,F, | G,E,B,G, | F,2 z G, |
 A,A,CA, | G,2 B,G, | F,F,A,F, | E,G,B,G, | A,A,CA, | G,2 B,G, | F,F,A,F, | E,2 z :|
+
+X:48
+T:48. Andantino
+C:koreai népdal
+M:3/4
+L:1/8
+K:D clef=bass
+D,3 E, D,E, | G,3 A, G,A, | B,2 A,B,G,E, | D,3 E, D,2 | G,3 A, G,A, | B,A, G,2 D,2 | G,3 A, G,2 | G,4 z2 :|
+|: D4 D2 | D2 B,2 A,2 | B,2 A,B,G,E, | D,3 E, D,2 | G,3 A, G,A, | B,A, G,2 D,2 | G,3 A, G,2 | G,4 z2 :|
